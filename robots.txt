@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://chaithanya-estates.onrender.com/sitemap.xml
